@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#7b3ff2">
+<title>TaskEarn BD</title>
+<style>*{box-sizing:border-box}body{margin:0;background:linear-gradient(180deg,#eef0ff 0%,#e9eaff 55%,#eef2ff 100%);font-family:Arial,"Noto Sans Bengali",sans-serif;color:#242442}button{font:inherit;border:0;cursor:pointer}.top{position:sticky;top:0;z-index:10;background:#fafaff;box-shadow:0 2px 10px #7772;padding-bottom:10px}.browser-title{height:52px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;color:#343446;font-size:18px}.search{font-size:30px}.refresh{font-size:28px}.brand-row{display:flex;justify-content:space-between;align-items:center;padding:8px 18px}.brand{font-size:22px;color:#5e8fd8;letter-spacing:.3px}.top-actions{display:flex;gap:9px}.top-actions button{width:44px;height:38px;border-radius:22px;background:#e5e2ff;color:#6d38db;font-weight:bold;position:relative}.top-actions i{position:absolute;right:-2px;top:-6px;background:#ef5960;color:white;border-radius:10px;font-size:11px;padding:3px 6px;font-style:normal}.top-actions button:last-child{background:linear-gradient(135deg,#7b46ef,#28b8ca);color:#fff}.bottom{position:fixed;bottom:0;left:0;right:0;height:76px;background:#fafaff;display:grid;grid-template-columns:repeat(5,1fr);z-index:20;box-shadow:0 -3px 15px #7772;padding-bottom:5px}.bottom button{background:transparent;color:#85879a;font-size:25px}.bottom button small{display:block;font-size:12px;font-weight:600}.bottom button.active{color:#7741e8}.fab{position:fixed;right:22px;bottom:94px;width:58px;height:58px;border-radius:50%;background:#f39a00;color:#fff;font-size:34px;z-index:25;box-shadow:0 7px 16px #b77a0070}.page{padding:14px 14px 105px}.title{font-size:30px;font-weight:800;margin:8px 0 16px}.card{background:#fff;border-radius:22px;padding:17px;margin-bottom:14px;box-shadow:0 3px 12px #6b65a014;border:1px solid #e4e3f2}.bonus{border:2px solid #efc56b;background:#fff9ee;display:flex;align-items:center;gap:14px}.bonus .gift{font-size:40px}.bonus h3{margin:0;font-size:20px}.muted{color:#858699}.btn{padding:11px 19px;border-radius:13px;background:linear-gradient(100deg,#7439dc,#5921b9);color:#fff;font-weight:700}.quick-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.quick{background:#fff;border-radius:15px;padding:10px 4px;text-align:center;box-shadow:0 2px 8px #7772}.quick .ico{font-size:26px;margin-bottom:5px}.quick small{font-size:12px;font-weight:700}.section-head{display:flex;justify-content:space-between;align-items:center;margin:17px 0 10px}.section-head h2{margin:0;font-size:21px}.section-head span{color:#8d79bb}.task{display:grid;grid-template-columns:62px 1fr auto;gap:12px;align-items:center}.thumb{width:62px;height:62px;border-radius:16px;background:#f6dfe5}.task h3{margin:0 0 4px;font-size:17px}.task p{margin:0;color:#9293a2;font-size:14px}.reward{color:#10a77b;font-size:18px;font-weight:800;text-align:right}.task .btn{margin-top:7px;padding:8px 15px}.balance{background:linear-gradient(125deg,#7b3fe5,#9c49e8);color:#fff;padding:22px;border-radius:23px}.balance .label{opacity:.7;letter-spacing:2px}.amount{font-size:38px;font-weight:900;margin:5px 0 10px}.balance-row{display:flex;gap:10px}.glass{flex:1;background:#ffffff28;color:#fff;border:1px solid #ffffff55;border-radius:12px;padding:10px}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.stat{text-align:center}.stat .big{font-size:25px;font-weight:800;margin:8px 0}.filters{display:flex;gap:8px;overflow:auto;padding-bottom:5px}.filter{white-space:nowrap;border:1px solid #bbb5db;background:#fff;color:#77709b;border-radius:18px;padding:8px 16px}.filter.active{background:linear-gradient(100deg,#7b3fe5,#b043df);color:#fff}.progress{height:8px;background:#e6e4f2;border-radius:10px;overflow:hidden;margin:10px 0}.progress i{display:block;height:100%;background:linear-gradient(90deg,#7c45ed,#2cb9d2);width:55%}.watch-hero{background:linear-gradient(110deg,#7950ea,#26bdc5);color:#fff;text-align:center;padding:28px;border-radius:23px}.watch-hero .play{font-size:52px}.tip-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.tip{text-align:center}.tip .ico{font-size:28px}.ref-code{background:#eeeaff;border:2px dashed #9363df;padding:18px;text-align:center;border-radius:15px;color:#7650c5;font-size:25px;font-weight:800;letter-spacing:5px}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.commission{text-align:center}.commission strong{font-size:27px;color:#5f32cb}.leader{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid #eee}.rank{width:38px;height:38px;border-radius:50%;background:#eee;text-align:center;padding-top:10px;font-weight:bold}.leader .money{margin-left:auto;color:#c38b17;font-weight:bold}.modal{position:fixed;inset:0;background:#0007;z-index:50;display:flex;align-items:flex-end}.modal.hidden{display:none}.sheet{background:#fff;width:100%;border-radius:25px 25px 0 0;padding:22px}.sheet input,.sheet select{width:100%;padding:14px;border:1px solid #ddd;border-radius:13px;margin:8px 0 14px;font-size:16px}.sheet .actions{display:flex;gap:10px}.sheet .actions button{flex:1;padding:13px;border-radius:13px}.cancel{background:#eee}.dark body{}.dark{background:#171528;color:#eee}.dark .top,.dark .bottom,.dark .card,.dark .quick,.dark .sheet{background:#211e35;color:#eee}.dark .muted,.dark .task p{color:#aaa}.dark .browser-title{color:#eee}.dark .top{box-shadow:none}.dark .bottom{box-shadow:0 -3px 15px #000}.dark .filter{background:#292540;color:#bbb}.dark .bonus{background:#302a24}.dark .stat,.dark .ref-code{background:#292540}.dark .modal{background:#0009}
+@media(min-width:600px){#app{max-width:430px;margin:auto;background:#eef0ff;min-height:100vh;box-shadow:0 0 30px #5555}.bottom{max-width:430px;left:50%;transform:translateX(-50%)}.fab{right:calc(50% - 190px)}}
+
+body{min-height:100vh}
+#app{min-height:100vh}
+.top{background:rgba(250,250,255,.96);backdrop-filter:blur(14px)}
+.brand{font-weight:800;letter-spacing:.2px}
+.brand:first-letter{color:#7951ef}
+.page{padding-top:18px}
+.card{border-color:#e1e1f1;box-shadow:0 5px 18px rgba(92,74,160,.08)}
+.quick{border:1px solid #e4e3ef}
+.quick:active,.btn:active,.fab:active{transform:scale(.96)}
+.fab{background:linear-gradient(145deg,#ffb000,#ed8d00);box-shadow:0 9px 22px rgba(226,137,0,.35)}
+.bottom{background:rgba(250,250,255,.97);backdrop-filter:blur(14px)}
+.bottom button{font-size:26px}
+.bottom button.active{font-weight:800}
+.done{opacity:.8}
+.done .thumb{background:#dcf8ee;color:#0aa47b;font-size:28px;text-align:center;padding-top:14px}
+@media(max-width:380px){
+ .brand{font-size:19px}.browser-title{font-size:16px}.quick small{font-size:11px}.task{grid-template-columns:52px 1fr auto}.thumb{width:52px;height:52px}
+}
+</style>
+</head>
+<body>
+<div id="app">
+  <header class="top">
+    <div class="browser-title"><span class="search">⌕</span><span id="pageTitle">Dashboard - TaskEarn</span><span class="refresh">↻</span></div>
+    <div class="brand-row">
+      <div class="brand">⚡ <b>TASK EARN BD</b></div>
+      <div class="top-actions"><button id="notifyBtn">🔔<i>1</i></button><button id="themeBtn">◐</button><button id="profileBtn">RX</button></div>
+    </div>
+  </header>
+
+  <main id="content"></main>
+
+  
+
+  <nav class="bottom">
+    <button data-page="home" class="active">⌂<small>Home</small></button>
+    <button data-page="tasks">☷<small>Tasks</small></button>
+    <button data-page="watch">▶<small>Watch</small></button>
+    <button data-page="refer">♟<small>Refer</small></button>
+    <button data-page="wallet">▣<small>Wallet</small></button>
+  </nav>
+</div>
+<div id="modal" class="modal hidden"></div>
+<script>const TASK_URL="https://www.effectivecpmnetwork.com/qw5juvk326?key=7fe3627f08df78b4ba4dcbf202f4cf96";
+
+const TASK_VERSION="30_tasks_v8";
+if(localStorage.taskVersion!==TASK_VERSION){
+  localStorage.removeItem("tasks");
+  localStorage.taskVersion=TASK_VERSION;
+}
+const DEVICE_KEY="taskearn_device_v1";
+const deviceId=localStorage.getItem(DEVICE_KEY)||crypto.randomUUID();
+localStorage.setItem(DEVICE_KEY,deviceId);
+let detectedIP="Detecting...";
+fetch("https://api.ipify.org?format=json",{cache:"no-store"})
+ .then(r=>r.json()).then(d=>{detectedIP=d.ip; updateIP();})
+ .catch(()=>{detectedIP="Unavailable";updateIP();});
+function updateIP(){
+ const el=document.querySelector("#ipStatus");
+ if(el) el.textContent="IP: "+detectedIP;
+}
+
+const state={
+ page:"home", theme:localStorage.theme||"light",
+ points:+localStorage.points||0,
+ completed:+localStorage.completed||0,
+ activeTaskId:+localStorage.activeTaskId||0,
+ tasks:JSON.parse(localStorage.tasks||"null")||[
+  {id:1,title:"Task 01",desc:"Open the task page and stay there for 30 seconds",cat:"Daily",reward:2,done:false},
+  {id:2,title:"Task 02",desc:"Open the task page and stay there for 30 seconds",cat:"Learning",reward:2,done:false},
+  {id:3,title:"Task 03",desc:"Open the task page and stay there for 30 seconds",cat:"Health",reward:2,done:false},
+  {id:4,title:"Task 04",desc:"Open the task page and stay there for 30 seconds",cat:"Daily",reward:2,done:false},
+  {id:5,title:"Task 05",desc:"Open the task page and stay there for 30 seconds",cat:"Learning",reward:2,done:false},
+  {id:6,title:"Task 06",desc:"Open the task page and stay there for 30 seconds",cat:"Health",reward:2,done:false},
+  {id:7,title:"Task 07",desc:"Open the task page and stay there for 30 seconds",cat:"Daily",reward:2,done:false},
+  {id:8,title:"Task 08",desc:"Open the task page and stay there for 30 seconds",cat:"Learning",reward:2,done:false},
+  {id:9,title:"Task 09",desc:"Open the task page and stay there for 30 seconds",cat:"Health",reward:2,done:false},
+  {id:10,title:"Task 10",desc:"Open the task page and stay there for 30 seconds",cat:"Daily",reward:2,done:false},
+  {id:11,title:"Task 11",desc:"Open the task page and stay there for 30 seconds",cat:"Learning",reward:2,done:false},
+  {id:12,title:"Task 12",desc:"Open the task page and stay there for 30 seconds",cat:"Health",reward:2,done:false},
+  {id:13,title:"Task 13",desc:"Open the task page and stay there for 30 seconds",cat:"Daily",reward:2,done:false},
+  {id:14,title:"Task 14",desc:"Open the task page and stay there for 30 seconds",cat:"Learning",reward:2,done:false},
+  {id:15,title:"Task 15",desc:"Open the task page and stay there for 30 seconds",cat:"Health",reward:2,done:false},
+  {id:16,title:"Task 16",desc:"Open the task page and stay there for 30 seconds",cat:"Daily",reward:2,done:false},
+  {id:17,title:"Task 17",desc:"Open the task page and stay there for 30 seconds",cat:"Learning",reward:2,done:false},
+  {id:18,title:"Task 18",desc:"Open the task page and stay there for 30 seconds",cat:"Health",reward:2,done:false},
+  {id:19,title:"Task 19",desc:"Open the task page and stay there for 30 seconds",cat:"Daily",reward:2,done:false},
+  {id:20,title:"Task 20",desc:"Open the task page and stay there for 30 seconds",cat:"Learning",reward:2,done:false},
+  {id:21,title:"Task 21",desc:"Open the task page and stay there for 30 seconds",cat:"Health",reward:2,done:false},
+  {id:22,title:"Task 22",desc:"Open the task page and stay there for 30 seconds",cat:"Daily",reward:2,done:false},
+  {id:23,title:"Task 23",desc:"Open the task page and stay there for 30 seconds",cat:"Learning",reward:2,done:false},
+  {id:24,title:"Task 24",desc:"Open the task page and stay there for 30 seconds",cat:"Health",reward:2,done:false},
+  {id:25,title:"Task 25",desc:"Open the task page and stay there for 30 seconds",cat:"Daily",reward:2,done:false},
+  {id:26,title:"Task 26",desc:"Open the task page and stay there for 30 seconds",cat:"Learning",reward:2,done:false},
+  {id:27,title:"Task 27",desc:"Open the task page and stay there for 30 seconds",cat:"Health",reward:2,done:false},
+  {id:28,title:"Task 28",desc:"Open the task page and stay there for 30 seconds",cat:"Daily",reward:2,done:false},
+  {id:29,title:"Task 29",desc:"Open the task page and stay there for 30 seconds",cat:"Learning",reward:2,done:false},
+  {id:30,title:"Task 30",desc:"Open the task page and stay there for 30 seconds",cat:"Health",reward:2,done:false},
+ ],
+ filter:"সব"
+};
+
+const $=s=>document.querySelector(s);
+const save=()=>{localStorage.tasks=JSON.stringify(state.tasks);localStorage.points=state.points;localStorage.completed=state.completed;localStorage.theme=state.theme};
+
+function taskCard(t){
+ const locked=!!state.activeTaskId && state.activeTaskId!==t.id;
+ const label=t.done?'Done':locked?'Locked':'Start';
+ return `<div class="card task ${t.done?'done':''}">
+   <div class="thumb">${t.done?'✓':locked?'🔒':'☷'}</div>
+   <div><h3>${t.title}</h3><p>${t.desc}</p><p style="color:#7b3ff2;font-size:12px;font-weight:700;margin:6px 0 0">⚠️ টাস্কে ঢুকে ৩০ সেকেন্ড ওই পেজে থাকতে হবে, তাছাড়া টাস্ক কম্পিলিট হবে না।</p><div class="progress"><i style="width:${t.done?100:0}%"></i></div><span class="muted">${t.cat}</span></div>
+   <div><div class="reward">+${t.reward} pts</div><button class="btn" ${t.done||locked?'disabled':''} onclick="startTask(${t.id})">${label}</button></div>
+ </div>`
+}
+function home(){
+ return `<div class="page">
+  <div class="card bonus"><div class="gift">🎁</div><div><h3>Daily Goal Available!</h3><div class="muted">Complete your daily tasks and keep your streak.</div></div><button class="btn" onclick="go('tasks')">View</button></div>
+  <div class="section-head"><h2>Quick Actions</h2></div>
+  <div class="quick-grid">
+   <button class="quick" onclick="go('watch')"><div class="ico">▶️</div><small>Focus</small></button>
+   <button class="quick" onclick="go('tasks')"><div class="ico">☷</div><small>Tasks</small></button>
+   <button class="quick" onclick="claimBonus()"><div class="ico">🎁</div><small>Bonus</small></button>
+   <button class="quick" onclick="go('refer')"><div class="ico">👥</div><small>Refer</small></button>
+   <button class="quick" onclick="spinNow()"><div class="ico">🎡</div><small>Spin</small></button>
+  </div>
+  <div class="section-head"><h2>Today's Progress</h2><span>${state.completed}/${state.tasks.length}</span></div>
+  <div class="card"><div class="muted">Completed tasks</div><div class="amount" style="font-size:30px">${state.completed}</div><div class="progress"><i style="width:${Math.min(100,state.completed/state.tasks.length*100)}%"></i></div><div class="muted">Keep going to finish today's goal.</div></div>
+  <div class="section-head"><h2>Featured Tasks</h2><span onclick="go('tasks')">View All</span></div>
+  ${state.tasks.slice(0,2).map(taskCard).join('')}
+  <div class="section-head"><h2>Top Earners</h2><span>Full List</span></div>
+  <div class="card">${[['A***',499],['S***',133],['M***',51],['R***',48],['T***',40]].map((x,i)=>`<div class="leader"><div class="rank">${i+1}</div><div><b>${x[0]}</b><div class="muted">Free</div></div><div class="money">${x[1]} pts</div></div>`).join('')}</div>
+  <div class="section-head"><h2>Recent Activity</h2><span>History</span></div>
+  <div class="card muted" style="text-align:center">No transactions yet</div>
+ </div>`
+}
+function tasks(){
+ let arr=state.filter==="সব"?state.tasks:state.tasks.filter(t=>t.cat===state.filter);
+ return `<div class="page"><div class="title">Tasks</div>
+ <div class="stats"><div class="card stat"><div class="muted">Today's points</div><div class="big">${state.points}</div></div><div class="card stat"><div class="muted">Total Tasks</div><div class="big">${state.tasks.length}</div></div></div>
+ <div class="filters">${['সব','Daily','Health','Learning'].map(f=>`<button class="filter ${state.filter===f?'active':''}" onclick="setFilter('${f}')">${f}</button>`).join('')}</div>
+ ${arr.length?arr.map(taskCard).join(''):`<div class="card muted" style="text-align:center">No tasks in this category.</div>`}
+ </div>`
+}
+function watch(){
+ return `<div class="page"><div class="title">Focus & Earn</div>
+ <div class="watch-hero"><div class="play">▶</div><h2>Start Focus Task</h2><p>Work for 30 seconds and earn points.</p><button class="btn" onclick="runTimer()">Start Task</button><div id="timer"></div></div>
+ <div class="section-head"><h2>Tips for Best Results</h2></div><div class="tip-grid">
+ ${[['📱','Use Mobile','Best experience on phone'],['🚫','No Distractions','Stay focused while working'],['🔊','Stay Active','Keep the app open'],['👁️','Finish Fully','Complete the timer']].map(x=>`<div class="card tip"><div class="ico">${x[0]}</div><b>${x[1]}</b><div class="muted">${x[2]}</div></div>`).join('')}</div>
+ <div class="card"><h2>Unlock More Daily Tasks</h2><p class="muted">Complete tasks consistently to improve your streak and level.</p><button class="btn" onclick="go('tasks')">View Tasks</button></div></div>`
+}
+function refer(){
+ return `<div class="page"><div class="title">Referral Program</div><div class="card" style="text-align:center"><div style="font-size:50px">🔗</div><p class="muted">Your Referral Code</p><div class="ref-code" onclick="copyRef()">YQ4LXKNA</div><p class="muted">Click to copy</p><div class="actions" style="display:flex;gap:8px"><button class="btn" onclick="copyRef()">Copy Link</button><button class="filter" onclick="shareRef()">Share</button><button class="filter">QR Code</button></div></div>
+ <div class="section-head"><h2>Community Structure</h2></div><div class="three">
+ <div class="card commission"><strong>10%</strong><br>Direct<br><span class="muted">0 referrals</span></div>
+ <div class="card commission"><strong>3%</strong><br>Level 2<br><span class="muted">0 referrals</span></div>
+ <div class="card commission"><strong>1%</strong><br>Level 3<br><span class="muted">0 referrals</span></div></div>
+ <div class="card"><h3>Start Earning Today</h3><p class="muted">Complete available tasks regularly, build your points balance, and keep your earning streak active.</p></div></div>`
+}
+function wallet(){
+ return `<div class="page"><div class="title">Wallet</div><div class="balance"><div class="label">TOTAL POINTS</div><div class="amount">${state.points} pts</div><div>Today earned: ${state.points} pts</div><div class="balance-row"><button class="glass" onclick="go('watch')">▶ Focus</button><button class="glass" onclick="withdraw()">↑ Withdraw</button></div></div>
+ <div class="card" style="margin-top:14px"><b>💰 Minimum Withdrawal: 100 টাকা</b><p class="muted">১০০ টাকা বা তার বেশি হলে Withdraw করতে পারবেন।</p></div>
+ <div class="stats" style="margin-top:14px"><div class="card stat"><div class="big">✓ ${state.completed}</div><div class="muted">Completed</div></div><div class="card stat"><div class="big">${state.tasks.length}</div><div class="muted">Total Tasks</div></div><div class="card stat"><div class="big">${state.points}</div><div class="muted">Earned</div></div><div class="card stat"><div class="big">0</div><div class="muted">Redeemed</div></div></div>
+ <div class="section-head"><h2>Recent Activity</h2><span>History</span></div><div class="card muted" style="text-align:center">${state.completed?state.completed+' task(s) completed':'No activity yet'}</div></div>`
+}
+function render(){
+ document.documentElement.className=state.theme==="dark"?"dark":"";
+ const pages={home:home,tasks:tasks,watch:watch,refer:refer,wallet:wallet};
+ $('#content').innerHTML=pages[state.page]();
+ $('#pageTitle').textContent={home:'Dashboard - TaskEarn',tasks:'Tasks - TaskEarn',watch:'Focus - TaskEarn',refer:'Referrals - TaskEarn',wallet:'Wallet - TaskEarn'}[state.page];
+ document.querySelectorAll('.bottom button').forEach(b=>b.classList.toggle('active',b.dataset.page===state.page));
+ save();
+}
+function go(p){state.page=p;render()}
+function setFilter(f){state.filter=f;render()}
+function startTask(id){
+ const t=state.tasks.find(x=>x.id===id);
+ if(!t||t.done)return;
+ if(state.activeTaskId && state.activeTaskId!==id){
+   alert('আগের টাস্কটি সম্পূর্ণ না হওয়া পর্যন্ত অন্য টাস্ক শুরু করা যাবে না।');
+   return;
+ }
+ state.activeTaskId=id; save(); render();
+ const opened=window.open(TASK_URL,'_blank');
+ if(!opened){
+   alert('লিংক খোলা যায়নি। ব্রাউজারের pop-up permission চালু করে আবার চেষ্টা করুন।');
+ }
+ let sec=30;
+ const timer=setInterval(()=>{
+   sec--;
+   if(sec<=0){
+     clearInterval(timer);
+     const task=state.tasks.find(x=>x.id===id);
+     if(task && !task.done){
+       task.done=true;
+       state.completed++;
+       state.points+=task.reward;
+       state.activeTaskId=0;
+       save();
+       alert(`Task completed! +${task.reward} points`);
+       render();
+     }
+   }
+ },1000);
+}
+function claimBonus(){
+ window.open(TASK_URL,'_blank');
+}
+function runTimer(){
+ window.open(TASK_URL,'_blank');
+ let sec=30;const btn=document.querySelector('.watch-hero .btn');btn.disabled=true;
+ const timer=$('#timer');timer.style.marginTop='14px';timer.style.fontSize='25px';timer.textContent=sec+'s';
+ const it=setInterval(()=>{sec--;timer.textContent=sec+'s';if(sec<=0){clearInterval(it);state.points+=10;save();alert('Focus task completed! +10 points');render()}},1000)
+}
+function spinNow(){ window.open(TASK_URL,'_blank'); }
+function showNotifications(){
+ $('#modal').classList.remove('hidden');
+ $('#modal').innerHTML=`<div class="sheet"><h2>🔔 Notifications</h2>
+ <div class="card"><b>📌 কাজের আপডেট</b><p class="muted">নতুন টাস্ক নিয়মিত যোগ হচ্ছে। প্রতিটি টাস্কে ঢুকে ৩০ সেকেন্ড পেজে থাকতে হবে, তাহলেই টাস্ক সম্পূর্ণ হবে।</p></div>
+ <div class="card"><b>💳 পেমেন্ট তথ্য</b><p class="muted">উইথড্র রিকোয়েস্ট সফলভাবে জমা হলে নির্বাচিত পেমেন্ট মাধ্যমে পেমেন্ট প্রসেস করা হবে।</p></div>
+ <button class="btn" onclick="closeModal()">ঠিক আছে</button></div>`;
+}
+function withdraw(){
+ if(state.points<100){alert('উইথড্র দেওয়ার পরিমাণ সঠিক নয়');return;}
+ $('#modal').classList.remove('hidden');
+ $('#modal').innerHTML=`<div class="sheet"><h2>💸 Withdraw</h2><p class="muted">আপনার ব্যালেন্স: ${state.points} টাকা</p>
+ <label>পেমেন্ট মাধ্যম</label><select id="withdrawMethod"><option>বিকাশ</option><option>নগদ</option><option>রকেট</option></select>
+ <label>উইথড্র পরিমাণ</label><input id="withdrawAmount" type="number" min="100" value="${state.points}">
+ <div class="actions"><button class="cancel" onclick="closeModal()">Cancel</button><button class="btn" onclick="submitWithdraw()">Withdraw</button></div></div>`;
+}
+function submitWithdraw(){
+ const amount=+(document.querySelector('#withdrawAmount')?.value||0);
+ if(amount<100 || amount>state.points){alert('উইথড্র দেওয়ার পরিমাণ সঠিক নয়');return;}
+ closeModal();alert('Withdraw Success');
+}
+
+function copyRef(){navigator.clipboard?.writeText('YQ4LXKNA').then(()=>alert('Referral code copied!')).catch(()=>alert('Code: YQ4LXKNA'))}
+function shareRef(){if(navigator.share)navigator.share({title:'TASK EARN BD',text:'Join my productivity community. Code: YQ4LXKNA'});else copyRef()}
+$('#themeBtn').onclick=()=>{state.theme=state.theme==='dark'?'light':'dark';render()};
+$('#profileBtn').onclick=()=>alert('Device ID: '+deviceId+'\n'+detectedIP);
+document.querySelectorAll('.bottom button').forEach(b=>b.onclick=()=>go(b.dataset.page));
+function closeModal(){$('#modal').classList.add('hidden')}
+
+$('#modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal()});
+render();
+</script>
+</body>
+</html>
